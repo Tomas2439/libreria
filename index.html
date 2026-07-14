@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Librería - Odin Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Mi Biblioteca</h1>
+    <button id="open-modal-btn">Nuevo Libro</button>
+
+    <!-- Nuestro Modal -->
+    <dialog id="book-dialog">
+        <form id="book-form">
+            <h2>Agregar libro</h2>
+
+            <div class="form-group">
+                <label for="title">Título:</label>
+                <input type="text" id="title" required>
+            </div>
+
+            <div class="form-group">
+                <label for="author">Autor:</label>
+                <input type="text" id="author" required>
+            </div>
+
+            <div class="form-group">
+                <label for="pages">Páginas:</label>
+                <input type="number" id="pages" required min="1">
+            </div>
+
+            <div class="form-group form-group-checkbox">
+                <input type="checkbox" id="is-read">
+                <label for="is-read">¿Ya lo leíste?</label>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit">Guardar Libro</button>
+                <button type="button" id="close-modal-btn">Cancelar</button>
+            </div>
+        </form>
+    </dialog>
+
+    <!-- Aquí se inyectarán las tarjetas desde JavaScript -->
+    <div id="library-container"></div>
+
+    <!-- Conexión con nuestro archivo JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
